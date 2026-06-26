@@ -1,0 +1,6 @@
+{
+  "name": "Plantão Fácil",
+  "description": "Gerencie seus plantões, controle suas finanças e organize suas escalas de trabalho de forma simples e livre de anúncios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
